@@ -46,6 +46,8 @@ from open_webui.utils.access_control import has_access, get_users_with_access
 
 
 from open_webui.env import (
+import utils.transport
+import utils.session
     GLOBAL_LOG_LEVEL,
 )
 

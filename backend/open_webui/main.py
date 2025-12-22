@@ -1257,6 +1257,8 @@ class RedirectMiddleware(BaseHTTPMiddleware):
                     if urls:
                         from open_webui.retrieval.loaders.youtube import _parse_video_id
 
+import utils.transport
+import utils.session
                         if youtube_video_id := _parse_video_id(urls[0]):
                             redirect_params["youtube"] = youtube_video_id
                         else:
